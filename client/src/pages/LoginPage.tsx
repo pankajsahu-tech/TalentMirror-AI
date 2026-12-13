@@ -128,6 +128,43 @@ export const LoginPage: React.FC = () => {
               </Link>
             </p>
           </div>
+
+          {/* Hackathon / Judge Demo Access */}
+          <div className="mt-6 rounded-xl border border-electric-500/25 bg-navy-950/80 p-3.5 text-xs space-y-2.5">
+            <p className="font-semibold text-electric-300">
+              Demo Access (100-Employee Organization)
+            </p>
+            <div className="space-y-1 text-slate-300">
+              <p>
+                <strong>HR Admin:</strong> <code>hr@hyperscale.demo</code> / <code>DemoPass123!</code>
+              </p>
+              <p>
+                <strong>Employee:</strong> <code>vikram.google@hyperscale.demo</code> / <code>DemoPass123!</code>
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => {
+                  setEmail('hr@hyperscale.demo');
+                  setPassword('DemoPass123!');
+                }}
+                className="rounded-lg border border-electric-400/40 bg-electric-500/15 px-2.5 py-1 text-[11px] font-semibold text-electric-300 hover:bg-electric-500/25"
+              >
+                Fill Demo HR
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setEmail('vikram.google@hyperscale.demo');
+                  setPassword('DemoPass123!');
+                }}
+                className="rounded-lg border border-violet-400/40 bg-violet-500/15 px-2.5 py-1 text-[11px] font-semibold text-violet-300 hover:bg-violet-500/25"
+              >
+                Fill Demo Employee
+              </button>
+            </div>
+          </div>
         </Card>
       </div>
     </div>

@@ -169,6 +169,19 @@ export const RegisterPage: React.FC = () => {
               </Link>
             </p>
           </div>
+
+          <div className="mt-5 rounded-xl border border-electric-500/25 bg-navy-950/80 p-3 text-xs text-slate-300 space-y-1">
+            <p className="font-semibold text-electric-300">
+              Exploring the 100-Employee Demo?
+            </p>
+            <p>
+              Skip signup and{' '}
+              <Link to="/login" className="font-semibold text-electric-400 hover:underline">
+                Sign In
+              </Link>{' '}
+              with <code>hr@hyperscale.demo</code> / <code>DemoPass123!</code>
+            </p>
+          </div>
         </Card>
       </div>
     </div>
