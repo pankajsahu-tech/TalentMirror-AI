@@ -1,10 +1,13 @@
 import crypto from 'crypto';
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
 import multer, { FileFilterCallback } from 'multer';
 import { Request } from 'express';
 
-const UPLOAD_ROOT = path.resolve(process.cwd(), 'uploads');
+const UPLOAD_ROOT = process.env.VERCEL
+  ? path.join(os.tmpdir(), 'talentmirror-uploads')
+  : path.resolve(process.cwd(), 'uploads');
 const MAX_DOCUMENT_SIZE_BYTES = 5 * 1024 * 1024; // 5 MB
 const MAX_SPREADSHEET_SIZE_BYTES = 5 * 1024 * 1024; // 5 MB
 
